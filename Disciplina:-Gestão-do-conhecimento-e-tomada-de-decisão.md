@@ -69,19 +69,32 @@ Indicadores de sucesso:
 ● Aumento de acesso ao site.
 ● Aumento de leads.
 Metas e métricas:
+
 ● Aumentar número de vendas
+
 ● Estreitar relacionamento com cliente, analisando melhor o perfil dele
+
 ● Melhorar experiência dos usuários, colhendo feedbacks.
+
 ● Propor modelo de campanha, analisando produtos que frequentemente são comprados
 em conjunto e criando anúncio ou pacote com preço atrativo.
+
 ● Capturar origem do usuário pelo acesso à plataforma, elaborando plano específico por
 região ou perfil.
+
 ● Capturar as compras realizadas vinda dos anúncios pagos em plataformas, assim
 medindo a eficácia dos mesmos.
+
 Monitoramento e controle:
+
 ● Chat de atendimento ao cliente.
+
 ● Análise de dados relacionado a vendas e reclamações.
+
 ● Controle de requisições feitas pelo site por tempo de resposta/segundo.
+
 ● Quantidades de acessos semanal e mensal.
+
 ● Atuação de concorrentes.
+
 ● Competitividade no preço dos produtos.
