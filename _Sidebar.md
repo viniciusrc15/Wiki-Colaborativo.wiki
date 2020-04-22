@@ -1,1 +1,1 @@
-[Saiba como utilizar este Wiki: ](https://github.com/viniciusrc15/Wiki-Colaborativo)
+[Saiba como utilizar este Wiki](https://github.com/viniciusrc15/Wiki-Colaborativo)
