@@ -1,4 +1,4 @@
-# Topicos II: Disciplina aplica o aprendizado da linguagem Pyhon
+# Topicos II: Disciplina aplica o aprendizado da linguagem Python
 
 ## O que é?
 É uma linguagem de alto nível caracterizada por ser uma linguagem híbrida (possui o processo de geração de linguagem intermediária semelhante ao Java).
