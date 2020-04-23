@@ -128,6 +128,3 @@ Monitoramento e controle:
 ● Atuação de concorrentes.
 
 ● Competitividade no preço dos produtos.
-
-
-![Alt Text](https://github.com/viniciusrc15/Wiki-Colaborativo/blob/master/img/28296bc0-d3f7-4f28-942d-12573c46c194.jpg)
